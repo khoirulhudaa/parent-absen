@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@keyframes pulse-grid {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 0.8; }
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+}
+
+.bg-grid-glow {
+  background: radial-gradient(circle at center, rgba(37, 99, 235, 0.15) 0%, transparent 70%);
+}
+
+::-webkit-scrollbar {
+  background-color: #bdbdbd;
+  overflow: hidden;
+  height: 6px;
+  width: 4px;
+  display: none;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgb(255, 255, 255);
+}
