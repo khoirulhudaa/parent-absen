@@ -1,4 +1,4 @@
-import { User, Mail, ShieldCheck, LogOut } from 'lucide-react';
+import { LogOut, Mail, ShieldCheck } from 'lucide-react';
 
 export default function ProfileSection({ userProfile, onLogout }: any) {
   return (
@@ -30,7 +30,7 @@ export default function ProfileSection({ userProfile, onLogout }: any) {
         </div>
       </div>
 
-      <button onClick={onLogout} className="w-full flex items-center justify-center gap-2 p-4 bg-red-500/10 text-red-500 rounded-2xl font-bold text-xs uppercase tracking-widest border border-red-500/20 active:scale-[0.98] transition-all">
+      <button onClick={onLogout} className="w-full cursor-pointer active:scale-[0.97] hover:brightness-90 flex items-center justify-center gap-2 p-4 bg-red-500/10 text-red-500 rounded-2xl font-bold text-xs uppercase tracking-widest border border-red-500/20 duration-200 transition-all">
         <LogOut size={16} /> Keluar Aplikasi
       </button>
     </div>
